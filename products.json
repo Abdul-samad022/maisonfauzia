@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Emerald Lace 3-Piece Loungewear Set",
+    "price": "GHS 150",
+    "description": "A luxurious deep-emerald loungewear set fearturing a soft ribbed crop cami with lace-trimmed straps, matching lacedetailed shorts, and relaxed-fit long pants. Perfect for cozy nights, casual louging, or stylish sleepwear.",
+    "image": "images/loungewear-set.jpg"
+  },
+  {
+    "name": "Cargo Jogger Pants",
+    "price": "GHS 380",
+    "description": "Comfortable and durable cargo joggers designed with multiple utility pockets, elastic waistband, and a modern tapered fit. Ideal for casual wear, work, or everyday outdoor activities.",
+    "image": "images/cargo-pants.jpg"
+  },
+  {
+    "name": "Tie-Dye Free-Size Kaftan Cillection",
+    "price": "GHS 220",
+    "description": "Vibrant tie-dye kaftans available in bold colors. Soft, breathable fabric with stone emblishment on the neckline. Free-Size, comfortable, and Perfect for everyday wear or casual outings.",
+    "image": "images/tie-dye.jpg"
+  },
+  {
+    "name": "Women’s Printed Free-Size Kaftan Gown",
+    "price": "GHS 180",
+    "description": "Vibrant free-size kaftan gown featuring bold splash prints and beautifully detailed neckline embroidery. Lightweight, comfortable, and perfect for casual wear, home relaxation, or special occasions.",
+    "image": "images/free-size-kaftan.jpg"
+  },
+  {
+    "name": "Women’s Embroidered V-Neck Bubu Kaftan",
+    "price": "GHS 750",
+    "description": "Elegant free-size bubu kaftan featuring detailed front embroidery, wide-flowing sleeves, and a soft, breathable fabric. Perfect for casual outings, gatherings, and comfortable everyday wear.",
+    "image": "images/bubu-kaftan.jpg"
+  }
+]
